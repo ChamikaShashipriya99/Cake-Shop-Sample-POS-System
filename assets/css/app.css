@@ -1,0 +1,20 @@
+/* Basic theming for Cake POS */
+body { background-color: #f8fafc; }
+.navbar-brand { font-weight: 600; }
+.card { border-radius: 10px; }
+.btn-primary { background-color: #7b3fe4; border-color: #6f36d3; }
+.btn-primary:hover { background-color: #6f36d3; border-color: #632fc1; }
+.btn-success { background-color: #16a34a; border-color: #15803d; }
+.table thead th { background: #f1f5f9; }
+.form-control:focus, .form-select:focus { box-shadow: 0 0 0 .2rem rgba(123,63,228,.15); }
+
+/* POS grid tweaks */
+.pos-product .price { font-weight: 600; color: #0f172a; }
+.pos-product .sku { color: #64748b; }
+
+/* Navbar gradient */
+.navbar-gradient { background-image: linear-gradient(90deg, #111827 0%, #1f2937 50%, #374151 100%); }
+.navbar-gradient .nav-link { color: rgba(255,255,255,.85); }
+.navbar-gradient .nav-link.active, .navbar-gradient .nav-link:hover { color: #fff; }
+.navbar-gradient .navbar-brand { color: #fff; }
+
